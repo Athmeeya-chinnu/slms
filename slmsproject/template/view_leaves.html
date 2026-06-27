@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Leave Request</title>
+    <link rel="stylesheet" href="{% static 'css/views_leaves.css' %}">
+</head>
+<body>
+    <center>
+   <nav> <h1>Staff Leave Request</h1></nav>
+    <br>
+    <table >
+        <tr><center>
+            <th>Staff Name</th>
+            <th>Leave Type</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Reason</th>
+            <th>Status</th>
+            <th>Action</th></center>
+        </tr>
+        {% for i in leaves %}
+        <tr><center>
+            <td>{{i.user.username}}</td>
+            <td>{{i.leave_type}}</td>
+            <td>{{i.start_date}}</td>
+            <td>{{i.end_date}}</td>
+            <td>{{i.reason}}</td>
+            <td>{{i.status}}</td>
+            <td></center>
+                {% if i.status == 'pending' %}
+                    <a href="{% url 'approve_leave' i.id %}">Approve</a>
+                    <a href="{% url 'reject_leave' i.id %}">Reject</a>
+                {% endif %}
+            </td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td>No leave request found</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <br>
+    <br>
+   <marquee behavior="scroll" direction="left"  scrollamount="6px"> <a href="{% url 'admin_dashboard' %}">Back to Admin Dashboard</a></marquee>
+    </center>
+</body>
+</html>

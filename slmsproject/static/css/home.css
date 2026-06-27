@@ -1,0 +1,61 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+body{
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPwdfo1HMWPNLdGWf0kAkvJDMiizAxTCV_PE6f3zGFFg&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.footer{
+    font-family:'Times New Roman', Times, serif;
+    
+    font-size: 30px;
+    text-align: center;
+    margin: 100px auto;
+}
+.center h1{
+    line-height: normal;
+    letter-spacing: 2px;
+}
+.center{
+    display: flex;
+    grid-template-rows: max-content;
+    text-align: center;
+    font-display: auto;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+.login{
+    background-color: yellowgreen;
+    color: black;
+    max-width: fit-content;
+    max-height: fit-content;
+    border: 8px;
+    gap: 20px;
+    font-weight: 500;
+    border-radius: 5px;
+}
+.register{
+    background-color: yellowgreen;
+    max-width: fit-content;
+    max-height: fit-content;
+    gap:20px;
+    font-weight: 500;
+    
+}
+a{
+    color: blanchedalmond;
+}
+button{
+   
+    background-color: rgb(19, 65, 49);
+    color: black;
+    display: inline-block;
+    flex: 1;
+    justify-content: center;
+}
+#id{
+    background-color: beige;
+}

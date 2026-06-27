@@ -1,0 +1,26 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    background-color:  rgb(197, 160, 112);
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYnfGDqEjVW5GmjjWqGlh5FhEIm34G4G4200dRbiS9mA&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+form{
+    background-color: rgb(70, 46, 16);
+    width: 280px;
+    height: 100px;
+    margin-top: 20px;
+    padding: 10px 10px;
+    border-color: rgb(226, 91, 91);
+    border-radius: 10px;
+}
+button{
+    width: 100px;
+    background-color:rgb(197, 160, 112);
+    border-radius: 5px;
+    border-color: rgb(63, 37, 5);
+}

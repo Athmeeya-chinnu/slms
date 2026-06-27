@@ -1,0 +1,44 @@
+*{
+    padding: 0%;
+    margin:0%;
+}
+body{
+    background-repeat: no-repeat;
+    background-size: cover;
+   background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR05gjHD4uirAMx7fxdQBJcIYbidGN2aZbT-AkL439j7A&s=10);
+
+}
+
+   
+td{
+background-color: rgb(134, 190, 212);
+color: rgb(88, 56, 12);
+ width: 100px;
+    height: 30px;
+     border-radius: 4px;
+     text-align: center;
+}
+    
+
+th{
+    background-color: rgb(117, 117, 212);
+    width: 100px;
+    height: 30px;
+    color: rgb(43, 22, 7);
+    border-radius: 4px;
+    text-align: center;
+   
+}
+h1{
+    color:midnightblue;
+    background-color: burlywood;
+}
+a{
+    color: rgb(33, 20, 58);
+    font-weight: 700;
+    
+}
+nav{
+    background-color: bisque;
+    width: 100%;
+}

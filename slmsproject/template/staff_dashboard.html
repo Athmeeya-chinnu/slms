@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>staff Dashboard</title>
+    <link rel="stylesheet" href="{%  static 'css/staff.css' %}">
+</head>
+<body>
+    <nav>
+        <h2>SLMS-Staff</h2>
+        <button><a href="{% url 'logout' %}" >Logout</a></button>
+    </nav>
+    <marquee behavior="scroll" direction="right" scrollamount="10px"> <center><h1>W e l c o m e{{request.user.Username}}</h1></center> </marquee>
+       <div class="main">
+    <div class="left">
+        <center>
+        <h3>Apply Leave</h3>
+        <p>submit a new leave request</p></center>
+      <center> <button> <a href="{% url 'apply_leave' %}" >apply</a> </center></button>
+        </div>
+        <div class="right">
+            <center>
+        <h3>My Leave status</h3>
+        <p>view your requests</p></center>
+        <center><button><a href="{% url 'my_leaves' %}" >view</a> </button></center> </div>
+         </div>
+</body>
+</html>

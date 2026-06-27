@@ -1,0 +1,58 @@
+body{
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjNkgKR1P_QWacdqzAlSTBnBSzleSxIUrDnAUsTOGWlQ&s=10);
+}
+nav{
+    background-color: bisque;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 300px;
+}
+nav button{
+    background-color: aquamarine;
+    border-radius: 5px;
+    
+}
+.main{
+    display: flex;
+    row-gap: auto;
+    justify-content: space-around;
+}
+.left-container{
+    
+    display: inline-block;
+    flex-direction: column;
+    font-size: medium;
+    padding: 10px 15px;
+    background-color:lightgreen;
+    justify-content:center;
+    border-radius: 20px;
+    margin-top: 100px;
+}
+.left-container button{
+    align-items: center;
+    background-color: yellowgreen;
+    border-radius: 4px;
+}
+.right-container button{
+    flex-direction: center;
+    align-items: center;
+    background-color: yellowgreen;
+    border-radius: 4px;
+    
+}
+.right-container{
+    
+    display: inline-block;
+    flex-direction: column;
+    font-size: medium;
+    padding: 10px 15px;
+    background-color:lightgreen;
+    justify-content: center;
+    border-radius: 20px;
+    margin-top: 100px;
+}

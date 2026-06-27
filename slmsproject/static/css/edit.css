@@ -1,0 +1,25 @@
+body{
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhntqMpRE0vkRwwuWohiZtpTaY9uJgWH4dxzx2IaLCw&s=10);
+}
+h2{
+    color: blue;
+}
+label{
+    line-height: 2;
+}
+
+.container{
+    width: 350px;
+    height: 200px;
+    border-radius: 35px;
+    border: palevioletred;
+    background-color: aqua;
+}
+a{
+    color: rgb(187, 13, 187);
+    font-weight: bolder;
+    font-family: 'Times New Roman', Times, serif;
+    
+}

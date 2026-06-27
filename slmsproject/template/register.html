@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="{% static 'css/register.css' %}">
+</head>
+<body>
+    <center>
+    <h1>SLMS Registration</h1>
+    <br>
+    <h2>Staff Leave Management</h2>
+    <br>
+    <form method="Post" border="2px">
+        {% csrf_token %}
+    <label>username</label>
+    <input type="text" name="username" placeholder="enter a name"> <br>
+    <br>
+    <label>password</label>
+    <input type="password" name="password" required placeholder="enter a password"> <br>
+    <br>
+    <label>role</label>
+    <select name="role" required>
+        <option value="">-- Select Role --</option>
+        <option value="admin">Admin</option>
+        <option value="staff">Staff</option>
+    </select><br>
+    <br>
+     <button type="submit"> Register</button>
+     </form>
+     <p>Already have an account?
+        <button><a href="{% url 'login' %}">Login</a></button>
+     </p> 
+     <p>
+        <marquee behavior="scroll" direction="right">Admin can manage staff and approve leave requests.</marquee>
+     </p>
+     </center>  
+</body>
+</html>

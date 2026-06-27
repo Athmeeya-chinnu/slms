@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{% static 'css/admin.css' %}">
+</head>
+
+<body>
+    <nav>
+    <h2>Admin Dashboard</h2>
+      <button> <a href ="{% url 'view_leaves'  %}" >View Leave Requests</a></button>
+    <button><a href="{% url 'logout' %}" >logout</a> </button></nav>
+    <div class="main">
+    <div class="left-container">
+        <center>
+    <h3>Total Leave Requests</h3>
+    <p>Manage All Staff leave application</p>
+    <button><a href="{% url 'view_leaves' %}">Open</a> </button> </center></div>
+
+    <div class="right-container">
+        <center>
+    <h3>Staff Management</h3>
+    <p>view Registered staff users</p>
+    <button><a href ="{% url 'manage_staff'%}" >Manage Staff</a> </button> </center> </div>
+    </div>
+</body>
+</html>

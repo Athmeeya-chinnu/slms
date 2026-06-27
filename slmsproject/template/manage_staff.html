@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/manage.css' %}">
+</head>
+<body>
+    <center>
+   <div class="main">
+    <h1>Manage_Satff</h1></div></center>
+    <button><a href="{% url 'add_staff' %}"> add Staff</a></button>
+    <br>
+    <br><center>
+    <table width="50%">
+        <tr>
+        <th  bgcolor="rgb(153, 96, 22) "  color="white">Username</th>
+        <th  bgcolor="rgb(153, 96, 22)">Actions</th>
+        </tr>
+        {% for i in staff_list %}
+        <tr>
+            <td     text-align="center"    bgcolor="lightgreen" >{{i.username}}</td>
+            <td  text-align="center"  bgcolor="lightgreen"  >
+                <center><button><a href="{% url 'edit_staff' i.id %}">EDIT</a></button>
+                <button><a href="{% url 'delete_staff' i.id %}" onclick="return confirm('ARE U SURE??')"> DELETE</a></button></center>
+            </td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td> NO STAFF FOUND</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+    </center>
+    <br>
+    
+    <marquee behavior="scroll" direction="left"  scrollamount="6px" color="yellow">
+        <div class="m">
+    <a href="{% url 'admin_dashboard' %}">Back to dashboard</a></div></marquee>
+
+</body>
+</html>
